@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang='en'><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+<title>Urban Threads | Gallery</title></head><body>
+
+<nav class="w3-bar w3-black" aria-label="Primary">
+  <a href="index.html" class="w3-bar-item w3-button">Home</a>
+  <a href="about.html" class="w3-bar-item w3-button w3-hide-small">About</a>
+  <a href="gallery.html" class="w3-bar-item w3-button w3-hide-small">Gallery</a>
+  <a href="contact.html" class="w3-bar-item w3-button w3-hide-small">Contact</a>
+  <a href="sitemap.html" class="w3-bar-item w3-button w3-hide-small">Sitemap</a>
+  <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="toggleNav()" aria-label="Open menu">☰</a>
+</nav>
+<div id="mobileNav" class="w3-bar-block w3-black w3-hide w3-hide-large w3-hide-medium" aria-label="Mobile menu">
+  <a href="about.html" class="w3-bar-item w3-button">About</a>
+  <a href="gallery.html" class="w3-bar-item w3-button">Gallery</a>
+  <a href="contact.html" class="w3-bar-item w3-button">Contact</a>
+  <a href="sitemap.html" class="w3-bar-item w3-button">Sitemap</a>
+</div>
+
+
+<nav class="breadcrumb container" aria-label="Breadcrumb">
+  <a href="index.html">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">Gallery</span>
+</nav>
+
+<main class="container">
+  <h1 class="center">Lookbook</h1>
+  <div class="w3-content w3-display-container" style="max-width:800px">
+    <img class="mySlides" src="assets/images/product_1.png" alt="Look 1" style="width:100%">
+    <img class="mySlides" src="assets/images/product_2.png" alt="Look 2" style="width:100%">
+    <img class="mySlides" src="assets/images/product_3.png" alt="Look 3" style="width:100%">
+    <img class="mySlides" src="assets/images/product_4.png" alt="Look 4" style="width:100%">
+    <img class="mySlides" src="assets/images/product_5.png" alt="Look 5" style="width:100%">
+    <img class="mySlides" src="assets/images/product_6.png" alt="Look 6" style="width:100%">
+    <button class="w3-button w3-black w3-display-left" onclick="plusDivs(-1)" aria-label="Previous slide">&#10094;</button>
+    <button class="w3-button w3-black w3-display-right" onclick="plusDivs(1)" aria-label="Next slide">&#10095;</button>
+  </div>
+</main>
+
+<footer class="w3-black w3-padding-16">
+  <div class="footer-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="sitemap.html">Sitemap</a>
+  </div>
+  <p class="center">© 2025 Urban Threads | Designed by Muhammad Ibad Nawaz</p>
+</footer>
+
+<script>
+function toggleNav(){var x=document.getElementById("mobileNav"); if(x.className.indexOf("w3-show")==-1){x.className+=" w3-show"}else{x.className=x.className.replace(" w3-show","");}}
+var slideIndex=1;
+function plusDivs(n){showDivs(slideIndex+=n);}
+function showDivs(n){var i,x=document.getElementsByClassName('mySlides'); if(n> x.length){slideIndex=1} if(n<1){slideIndex=x.length} for(i=0;i<x.length;i++){x[i].style.display='none';} x[slideIndex-1].style.display='block';}
+window.onload=function(){showDivs(slideIndex);}
+</script>
+</body></html>

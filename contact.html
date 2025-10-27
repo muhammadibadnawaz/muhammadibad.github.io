@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang='en'><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+<title>Urban Threads | Contact</title></head><body>
+
+<nav class="w3-bar w3-black" aria-label="Primary">
+  <a href="index.html" class="w3-bar-item w3-button">Home</a>
+  <a href="about.html" class="w3-bar-item w3-button w3-hide-small">About</a>
+  <a href="gallery.html" class="w3-bar-item w3-button w3-hide-small">Gallery</a>
+  <a href="contact.html" class="w3-bar-item w3-button w3-hide-small">Contact</a>
+  <a href="sitemap.html" class="w3-bar-item w3-button w3-hide-small">Sitemap</a>
+  <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="toggleNav()" aria-label="Open menu">☰</a>
+</nav>
+<div id="mobileNav" class="w3-bar-block w3-black w3-hide w3-hide-large w3-hide-medium" aria-label="Mobile menu">
+  <a href="about.html" class="w3-bar-item w3-button">About</a>
+  <a href="gallery.html" class="w3-bar-item w3-button">Gallery</a>
+  <a href="contact.html" class="w3-bar-item w3-button">Contact</a>
+  <a href="sitemap.html" class="w3-bar-item w3-button">Sitemap</a>
+</div>
+
+
+<nav class="breadcrumb container" aria-label="Breadcrumb">
+  <a href="index.html">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">Contact</span>
+</nav>
+
+<main class="container">
+  <h1>Contact Us</h1>
+
+  <section aria-labelledby="shortFormTitle" class="w3-margin-bottom">
+    <h2 id="shortFormTitle">Short Form (Newsletter)</h2>
+    <form class="w3-container w3-light-grey w3-padding w3-card" onsubmit="return false">
+      <div class="field">
+        <label for="sf-email">Email</label>
+        <input id="sf-email" type="email" class="w3-input w3-border" required>
+      </div>
+      <div class="field">
+        <label for="sf-frequency">Updates</label>
+        <select id="sf-frequency" class="w3-select" required>
+          <option value="" disabled selected>Select frequency</option>
+          <option>Weekly</option><option>Monthly</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Interests</label>
+        <label><input type="checkbox"> Jackets</label>
+        <label><input type="checkbox"> Tees</label>
+        <label><input type="checkbox"> Casual</label>
+      </div>
+      <button class="w3-button w3-black" type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <section aria-labelledby="longFormTitle">
+    <h2 id="longFormTitle">Long Form (Support)</h2>
+    <form class="w3-container w3-padding w3-card" onsubmit="return false">
+      <fieldset class="w3-margin-bottom">
+        <legend>Section 1: Contact Info</legend>
+        <div class="field"><label for="lf-name">Name</label><input id="lf-name" class="w3-input w3-border" required></div>
+        <div class="field"><label for="lf-email">Email</label><input id="lf-email" type="email" class="w3-input w3-border" required></div>
+        <div class="field"><label for="lf-order">Order Number (optional)</label><input id="lf-order" class="w3-input w3-border"></div>
+      </fieldset>
+
+      <fieldset class="w3-margin-bottom">
+        <legend>Section 2: Request Details</legend>
+        <div class="field">
+          <label for="lf-topic">Topic</label>
+          <select id="lf-topic" class="w3-select" required>
+            <option value="" disabled selected>Select a topic</option>
+            <option>Shipping</option><option>Returns</option><option>Product</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Urgency</label>
+          <label><input type="radio" name="urgency" required> Low</label>
+          <label><input type="radio" name="urgency"> Normal</label>
+          <label><input type="radio" name="urgency"> High</label>
+        </div>
+        <div class="field">
+          <label for="lf-message">Message</label>
+          <textarea id="lf-message" rows="6" class="w3-input w3-border" required></textarea>
+        </div>
+        <div class="field">
+          <label for="lf-file">Attachment</label>
+          <input id="lf-file" type="file" class="w3-input w3-border">
+        </div>
+      </fieldset>
+      <button class="w3-button w3-black" type="submit">Send</button>
+    </form>
+  </section>
+
+  <section class="w3-margin-top">
+    <button class="w3-button w3-black" onclick="openModal()">Open Store Hours</button>
+  </section>
+</main>
+
+<div id="demoModal" class="w3-modal" role="dialog" aria-modal="true" aria-label="Store hours dialog">
+  <div class="w3-modal-content modal-content w3-padding">
+    <span class="w3-button w3-display-topright" onclick="closeModal()" aria-label="Close dialog">×</span>
+    <h3>Store Hours</h3>
+    <p>Mon-Fri 10am-6pm, Sat 11am-4pm, Sun closed.</p>
+  </div>
+</div>
+
+<footer class="w3-black w3-padding-16">
+  <div class="footer-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="sitemap.html">Sitemap</a>
+  </div>
+  <p class="center">© 2025 Urban Threads | Designed by Muhammad Ibad Nawaz</p>
+</footer>
+
+<script>
+function toggleNav(){var x=document.getElementById("mobileNav"); if(x.className.indexOf("w3-show")==-1){x.className+=" w3-show"}else{x.className=x.className.replace(" w3-show","");}}
+function openModal(){document.getElementById('demoModal').style.display='block';}
+function closeModal(){document.getElementById('demoModal').style.display='none';}
+function toggleAccordion(id){var x=document.getElementById(id); if(x.className.indexOf("w3-show")==-1){x.className+=" w3-show";} else {x.className=x.className.replace(" w3-show","");}}
+function filterCards(){var val=document.getElementById('filterSelect').value; var cards=document.querySelectorAll('[data-type]'); cards.forEach(function(c){ if(val==='all'||c.dataset.type===val){c.style.display='';}else{c.style.display='none';} });}
+</script>
+
+</body></html>

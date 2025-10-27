@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang='en'><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+<title>Urban Threads | Sitemap</title></head><body>
+
+<nav class="w3-bar w3-black" aria-label="Primary">
+  <a href="index.html" class="w3-bar-item w3-button">Home</a>
+  <a href="about.html" class="w3-bar-item w3-button w3-hide-small">About</a>
+  <a href="gallery.html" class="w3-bar-item w3-button w3-hide-small">Gallery</a>
+  <a href="contact.html" class="w3-bar-item w3-button w3-hide-small">Contact</a>
+  <a href="sitemap.html" class="w3-bar-item w3-button w3-hide-small">Sitemap</a>
+  <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="toggleNav()" aria-label="Open menu">☰</a>
+</nav>
+<div id="mobileNav" class="w3-bar-block w3-black w3-hide w3-hide-large w3-hide-medium" aria-label="Mobile menu">
+  <a href="about.html" class="w3-bar-item w3-button">About</a>
+  <a href="gallery.html" class="w3-bar-item w3-button">Gallery</a>
+  <a href="contact.html" class="w3-bar-item w3-button">Contact</a>
+  <a href="sitemap.html" class="w3-bar-item w3-button">Sitemap</a>
+</div>
+
+
+<nav class="breadcrumb container" aria-label="Breadcrumb">
+  <a href="index.html">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">Sitemap</span>
+</nav>
+
+<main class="container">
+  <h1>Sitemap</h1>
+  <ul class="w3-ul">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="sitemap.html" aria-current="page">Sitemap</a></li>
+  </ul>
+
+  <h2>Validation Screenshots</h2>
+  <p>Place these images in your PDF submission as proof of passing validation.</p>
+  <div class="grid grid-2">
+    <figure>
+      <img src="validation/html_validation.png" alt="HTML validation passed placeholder" style="width:100%">
+      <figcaption>HTML Validation (placeholder)</figcaption>
+    </figure>
+    <figure>
+      <img src="validation/css_validation.png" alt="CSS validation passed placeholder" style="width:100%">
+      <figcaption>CSS Validation (placeholder)</figcaption>
+    </figure>
+  </div>
+</main>
+
+<footer class="w3-black w3-padding-16">
+  <div class="footer-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="sitemap.html">Sitemap</a>
+  </div>
+  <p class="center">© 2025 Urban Threads | Designed by Muhammad Ibad Nawaz</p>
+</footer>
+
+<script>
+function toggleNav(){var x=document.getElementById("mobileNav"); if(x.className.indexOf("w3-show")==-1){x.className+=" w3-show"}else{x.className=x.className.replace(" w3-show","");}}
+function openModal(){document.getElementById('demoModal').style.display='block';}
+function closeModal(){document.getElementById('demoModal').style.display='none';}
+function toggleAccordion(id){var x=document.getElementById(id); if(x.className.indexOf("w3-show")==-1){x.className+=" w3-show";} else {x.className=x.className.replace(" w3-show","");}}
+function filterCards(){var val=document.getElementById('filterSelect').value; var cards=document.querySelectorAll('[data-type]'); cards.forEach(function(c){ if(val==='all'||c.dataset.type===val){c.style.display='';}else{c.style.display='none';} });}
+</script>
+
+</body></html>

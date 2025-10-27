@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang='en'><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+<title>Urban Threads | Home</title></head><body>
+
+<nav class="w3-bar w3-black" aria-label="Primary">
+  <a href="index.html" class="w3-bar-item w3-button">Home</a>
+  <a href="about.html" class="w3-bar-item w3-button w3-hide-small">About</a>
+  <a href="gallery.html" class="w3-bar-item w3-button w3-hide-small">Gallery</a>
+  <a href="contact.html" class="w3-bar-item w3-button w3-hide-small">Contact</a>
+  <a href="sitemap.html" class="w3-bar-item w3-button w3-hide-small">Sitemap</a>
+  <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="toggleNav()" aria-label="Open menu">☰</a>
+</nav>
+<div id="mobileNav" class="w3-bar-block w3-black w3-hide w3-hide-large w3-hide-medium" aria-label="Mobile menu">
+  <a href="about.html" class="w3-bar-item w3-button">About</a>
+  <a href="gallery.html" class="w3-bar-item w3-button">Gallery</a>
+  <a href="contact.html" class="w3-bar-item w3-button">Contact</a>
+  <a href="sitemap.html" class="w3-bar-item w3-button">Sitemap</a>
+</div>
+
+
+<nav class="breadcrumb container" aria-label="Breadcrumb">
+  <a href="index.html">Home</a>
+</nav>
+
+<header class="hero" role="banner">
+  <div>
+    <h1>Urban Threads</h1>
+    <p>Style that speaks for you.</p>
+    <button class="w3-button w3-white w3-border" onclick="openModal()">Open Promo</button>
+  </div>
+</header>
+
+<main>
+  <section class="container">
+    <h2 class="center">Featured Products</h2>
+    <div class="nav-secondary" aria-label="Filter">
+      <label for="filterSelect">Filter:</label>
+      <select id="filterSelect" class="w3-select" onchange="filterCards()" aria-label="Filter products">
+        <option value="all">All</option>
+        <option value="jackets">Jackets</option>
+        <option value="tees">Tees</option>
+        <option value="casual">Casual</option>
+      </select>
+    </div>
+    <div class="grid grid-3">
+      <article class="card w3-card" data-type="jackets">
+        <img src="assets/images/product_1.png" alt="Black jacket on hanger">
+        <div class="card-body">
+          <h3 class="w3-small">Classic Jacket</h3>
+          <p>Clean lines. Everyday comfort.</p>
+          <button class="w3-button w3-black" onclick="openModal()">Details</button>
+        </div>
+      </article>
+      <article class="card w3-card" data-type="tees">
+        <img src="assets/images/product_2.png" alt="White tee folded">
+        <div class="card-body">
+          <h3 class="w3-small">Summer Tee</h3>
+          <p>Lightweight, breathable cotton.</p>
+          <button class="w3-button w3-black" onclick="openModal()">Details</button>
+        </div>
+      </article>
+      <article class="card w3-card" data-type="casual">
+        <img src="assets/images/product_3.png" alt="Casual wear set">
+        <div class="card-body">
+          <h3 class="w3-small">Weekend Set</h3>
+          <p>Relaxed fit for daily wear.</p>
+          <button class="w3-button w3-black" onclick="openModal()">Details</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="container accordion">
+    <button class="w3-button w3-block w3-light-grey" onclick="toggleAccordion('acc1')" aria-expanded="false">Shipping & Returns</button>
+    <div id="acc1" class="w3-hide w3-animate-opacity w3-padding">Free shipping over $50. 30-day returns.</div>
+  </section>
+
+  <section class="container">
+    <h2>Brand Audio Teaser</h2>
+    <audio controls aria-label="Brand audio sample">
+      <source src="assets/media/sample.wav" type="audio/wav">
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+</main>
+
+<div id="demoModal" class="w3-modal" role="dialog" aria-modal="true" aria-label="Promo dialog">
+  <div class="w3-modal-content modal-content w3-padding">
+    <span class="w3-button w3-display-topright" onclick="closeModal()" aria-label="Close dialog">×</span>
+    <h3>New Season Drop</h3>
+    <p>Explore our latest arrivals - limited stock.</p>
+  </div>
+</div>
+
+<footer class="w3-black w3-padding-16">
+  <div class="footer-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="sitemap.html">Sitemap</a>
+  </div>
+  <p class="center">© 2025 Urban Threads | Designed by Muhammad Ibad Nawaz</p>
+</footer>
+
+<script>
+function toggleNav(){var x=document.getElementById("mobileNav"); if(x.className.indexOf("w3-show")==-1){x.className+=" w3-show"}else{x.className=x.className.replace(" w3-show","");}}
+function openModal(){document.getElementById('demoModal').style.display='block';}
+function closeModal(){document.getElementById('demoModal').style.display='none';}
+function toggleAccordion(id){var x=document.getElementById(id); if(x.className.indexOf("w3-show")==-1){x.className+=" w3-show";} else {x.className=x.className.replace(" w3-show","");}}
+function filterCards(){var val=document.getElementById('filterSelect').value; var cards=document.querySelectorAll('[data-type]'); cards.forEach(function(c){ if(val==='all'||c.dataset.type===val){c.style.display='';}else{c.style.display='none';} });}
+</script>
+
+</body></html>
